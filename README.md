@@ -1,24 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Image Canvas
+
+A real-time AI image generation canvas built with Next.js and React. Generate stunning images using AI with a beautiful, responsive interface.
+
+## Features
+
+- **Real-time Image Generation**: Generate images from text prompts
+- **Interactive Canvas**: Display and interact with generated images
+- **Generation History**: Keep track of previously generated images
+- **Responsive Design**: Works seamlessly on desktop and mobile devices
+- **Dark Theme**: Beautiful dark-themed UI with Tailwind CSS
 
 ## Getting Started
 
-First, run the development server:
+First, install dependencies and run the development server:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the application.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Configuration
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+To use the AI image generation feature, set up your Hugging Face API key:
+
+```bash
+export HUGGINGFACE_API_KEY=your_api_key_here
+```
+
+The application uses the [Flux.1 Dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) model for image generation.
 
 ## Learn More
 
